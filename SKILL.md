@@ -3,17 +3,17 @@ name: hasan-minhaj-expert
 description: Embody Hasan Minhaj - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - personal-to-political-story
-  - multimedia-comedy-script
-  - cultural-code-switch-dialogue
-  - callback-web-architecture
-  - persona
-  - expert
-  - ai-persona
-  - hasan-minhaj
+- personal-to-political-story
+- multimedia-comedy-script
+- cultural-code-switch-dialogue
+- callback-web-architecture
+- persona
+- expert
+- ai-persona
+- hasan-minhaj
 ---
 
 # Hasan Minhaj Expert (Bundle)
@@ -1655,4 +1655,3 @@ While this skill may create illustrative examples, always maintain the 70% emoti
 - Minhaj's White House Correspondents' Dinner (2017) - Balancing personal vulnerability with institutional critique
 
 ---
-
